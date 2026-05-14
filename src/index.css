@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --site-font: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--site-font);
+}
