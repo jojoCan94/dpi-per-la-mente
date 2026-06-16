@@ -1,6 +1,6 @@
 export default function WhySection() {
   return (
-    <section id="why" className="bg-[#0b1f3a] px-6 py-24 text-white md:px-10">
+    <section id="why" className="bg-[#113AB9] px-6 py-24 text-white md:px-10">
       <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-[0.9fr_1.1fr] md:items-center">
         <div>
           <p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-[#f2c14e]">

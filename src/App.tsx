@@ -3,9 +3,9 @@ import Navbar from "./components/Navbar";
 import AboutSection from "./sections/AboutSection";
 import AudienceSection from "./sections/AudienceSection";
 import CTASection from "./sections/CTASection";
+import DataSection from "./sections/DataSection";
 import Footer from "./sections/Footer";
 import HeroSection from "./sections/HeroSection";
-import PillarsSection from "./sections/PillarsSection";
 import WhySection from "./sections/WhySection";
 
 
@@ -17,7 +17,7 @@ function App() {
       <HeroSection />
       <AboutSection />
       <WhySection />
-      <PillarsSection />
+      <DataSection />
       <AudienceSection />
       <CTASection />
       <Footer />

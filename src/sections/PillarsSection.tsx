@@ -26,7 +26,7 @@ export default function PillarsSection() {
             I pilastri
           </p>
 
-          <h2 className="text-4xl font-bold text-[#0b1f3a] md:text-5xl">
+          <h2 className="text-4xl font-bold text-[#113AB9] md:text-5xl">
             Le basi di una nuova cultura della prevenzione.
           </h2>
         </div>
@@ -37,7 +37,7 @@ export default function PillarsSection() {
               key={pillar.title}
               className="rounded-3xl border border-slate-200 bg-[#f7f8fb] p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
             >
-              <h3 className="mb-4 text-2xl font-bold text-[#0b1f3a]">
+              <h3 className="mb-4 text-2xl font-bold text-[#113AB9]">
                 {pillar.title}
               </h3>
 
