@@ -3,8 +3,8 @@ import { FiBarChart2, FiEdit3 } from "react-icons/fi";
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen overflow-hidden bg-[#0b1f3a] text-white">
-      <div className="absolute inset-0 bg-gradient-to-br from-[#0b1f3a] via-[#102d52] to-[#061220]" />
+    <section className="relative min-h-screen overflow-hidden bg-[#113AB9] text-white">
+      <div className="absolute inset-0 bg-gradient-to-br from-[#113AB9] via-[#0F3197] to-[#081B5F]" />
 
       <div className="relative z-10 mx-auto grid min-h-screen max-w-7xl gap-12 px-6 pb-24 pt-32 md:px-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
         <div>
@@ -36,7 +36,7 @@ export default function HeroSection() {
           >
             <a
               href="#participate"
-              className="inline-flex items-center gap-3 rounded-full bg-[#f2c14e] px-7 py-3 font-semibold text-[#0b1f3a] transition hover:-translate-y-0.5 hover:bg-[#ffd36b]"
+              className="inline-flex items-center gap-3 rounded-full bg-[#f2c14e] px-7 py-3 font-semibold text-[#081B5F] transition hover:-translate-y-0.5 hover:bg-[#ffd36b]"
             >
               <FiEdit3 aria-hidden="true" />
               Compila il form

@@ -22,7 +22,7 @@ export default function AudienceSection() {
             A chi si rivolge
           </p>
 
-          <h2 className="text-4xl font-bold text-[#0b1f3a] md:text-5xl">
+          <h2 className="text-4xl font-bold text-[#113AB9] md:text-5xl">
             Un progetto pensato per chi vive, guida e costruisce ambienti di
             lavoro.
           </h2>
@@ -34,9 +34,9 @@ export default function AudienceSection() {
               key={audience.title}
               className="rounded-3xl bg-white p-8 shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:shadow-xl"
             >
-              <div className="mb-6 h-12 w-12 rounded-2xl bg-[#0b1f3a]" />
+              <div className="mb-6 h-12 w-12 rounded-2xl bg-[#113AB9]" />
 
-              <h3 className="mb-4 text-2xl font-bold text-[#0b1f3a]">
+              <h3 className="mb-4 text-2xl font-bold text-[#113AB9]">
                 {audience.title}
               </h3>
 

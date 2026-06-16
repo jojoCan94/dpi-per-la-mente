@@ -44,7 +44,7 @@ export default function DataSection() {
               Dati dell'indagine
             </p>
 
-            <h2 className="text-4xl font-bold text-[#0b1f3a] md:text-5xl">
+            <h2 className="text-4xl font-bold text-[#113AB9] md:text-5xl">
               Una fotografia aggregata del benessere mentale al lavoro.
             </h2>
           </div>
@@ -65,14 +65,14 @@ export default function DataSection() {
                 key={item.label}
                 className="rounded-lg border border-slate-200 bg-[#f7f8fb] p-6"
               >
-                <div className="mb-6 flex h-11 w-11 items-center justify-center rounded-lg bg-[#0b1f3a] text-white">
+                <div className="mb-6 flex h-11 w-11 items-center justify-center rounded-lg bg-[#113AB9] text-white">
                   <Icon aria-hidden="true" />
                 </div>
 
-                <p className="text-4xl font-black text-[#0b1f3a]">
+                <p className="text-4xl font-black text-[#113AB9]">
                   {item.value}
                 </p>
-                <h3 className="mt-3 text-lg font-bold text-[#0b1f3a]">
+                <h3 className="mt-3 text-lg font-bold text-[#113AB9]">
                   {item.label}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-slate-600">
@@ -84,7 +84,7 @@ export default function DataSection() {
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
-          <article className="rounded-lg border border-slate-200 bg-[#0b1f3a] p-7 text-white">
+          <article className="rounded-lg border border-slate-200 bg-[#113AB9] p-7 text-white">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#f2c14e]">
               Lettura mock
             </p>
@@ -101,7 +101,7 @@ export default function DataSection() {
 
           <article className="rounded-lg border border-slate-200 bg-[#f7f8fb] p-7">
             <div className="mb-7 flex items-center justify-between gap-4">
-              <h3 className="text-2xl font-bold text-[#0b1f3a]">
+              <h3 className="text-2xl font-bold text-[#113AB9]">
                 Distribuzione dei segnali
               </h3>
               <span className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-500 ring-1 ring-slate-200">
@@ -114,7 +114,7 @@ export default function DataSection() {
                 <div key={item.label}>
                   <div className="mb-2 flex items-center justify-between gap-4 text-sm font-semibold">
                     <span className="text-slate-700">{item.label}</span>
-                    <span className="text-[#0b1f3a]">{item.value}%</span>
+                    <span className="text-[#113AB9]">{item.value}%</span>
                   </div>
                   <div className="h-3 overflow-hidden rounded-full bg-slate-200">
                     <div
