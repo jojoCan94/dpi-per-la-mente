@@ -7,7 +7,7 @@ export default function AboutSection() {
             Il progetto
           </p>
 
-          <h2 className="text-4xl font-bold text-[#0b1f3a] md:text-5xl">
+          <h2 className="text-4xl font-bold text-[#113AB9] md:text-5xl">
             Proteggere la mente significa proteggere le persone.
           </h2>
         </div>
