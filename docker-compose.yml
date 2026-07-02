@@ -1,0 +1,29 @@
+﻿services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: dpi-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: "Developer"
+      SA_PASSWORD: "Dpi_local_Dev_2026!"
+    ports:
+      - "1433:1433"
+    volumes:
+      - dpi-sqlserver-data:/var/opt/mssql
+
+  api:
+    image: mcr.microsoft.com/dotnet/sdk:8.0
+    container_name: dpi-api
+    working_dir: /app/backend/Dpi.Api
+    command: dotnet run --urls http://0.0.0.0:8080
+    environment:
+      ConnectionStrings__DpiDatabase: "Server=sqlserver,1433;Database=DpiPerLaMente;User Id=sa;Password=Dpi_local_Dev_2026!;TrustServerCertificate=True;"
+    ports:
+      - "5088:8080"
+    volumes:
+      - .:/app
+    depends_on:
+      - sqlserver
+
+volumes:
+  dpi-sqlserver-data:

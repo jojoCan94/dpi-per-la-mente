@@ -1,0 +1,19 @@
+﻿@DpiApi_HostAddress = http://localhost:5088
+
+GET {{DpiApi_HostAddress}}/health
+Accept: application/json
+
+###
+
+POST {{DpiApi_HostAddress}}/api/admin/sync-jotform-mock
+Accept: application/json
+
+###
+
+GET {{DpiApi_HostAddress}}/api/admin/submissions?take=10
+Accept: application/json
+
+###
+
+GET {{DpiApi_HostAddress}}/api/stats/public-dashboard
+Accept: application/json
